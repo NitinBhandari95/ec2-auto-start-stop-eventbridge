@@ -13,7 +13,7 @@ The repo has four parts:
 | `README.md` (this file) | The problem, the possible solutions, the chosen solution, and the AWS services and tools used |
 | [`docs/console-steps.md`](docs/console-steps.md) | The whole setup done by clicking through the AWS Console |
 | [`docs/cli-steps.md`](docs/cli-steps.md) | The same setup done with the AWS CLI, so it can be repeated |
-| [`docs/flowchart.md`](docs/flowchart.md) | A flowchart of what happens every Monday, from the schedule firing to the server stopping |
+| [`images/weekly-scraper-flowchart.png`](images/weekly-scraper-flowchart.png) | A flowchart of what happens every Monday, from the schedule firing to the server stopping, and how the AWS pieces connect |
 
 All names, IDs, IPs and the account number in this repo are placeholders. The
 IPs use `203.0.113.x`, a range kept for documentation. The instance ID is
@@ -64,6 +64,8 @@ A few things make this less simple than it sounds.
 Fargate stays a sensible next step once the scrapers are in a container.
 
 ## The solution
+
+![Weekly Monday scraper workflow](images/weekly-scraper-flowchart.png)
 
 The solution has two halves. One lives outside the server and decides *when*
 it runs. The other lives inside the server and decides *what* happens once it
